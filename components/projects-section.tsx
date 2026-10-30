@@ -17,7 +17,7 @@ const projects = [
     gradient: "from-violet-500/30 via-purple-500/20 to-fuchsia-500/30",
     accentColor: "oklch(0.72 0.22 310)",
     borderGradient: "from-violet-500 via-purple-500 to-fuchsia-500",
-    image: "/projects/cloudsync-pro.png",
+    image: "/projects/cloudsync-pro.webp",
     github: "https://github.com",
     demo: "https://demo.com",
     stats: {
@@ -36,7 +36,7 @@ const projects = [
     gradient: "from-cyan-500/30 via-blue-500/20 to-indigo-500/30",
     accentColor: "oklch(0.70 0.2 200)",
     borderGradient: "from-cyan-500 via-blue-500 to-indigo-500",
-    image: "/projects/neuralchat-ai.png",
+    image: "/projects/neuralchat-ai.webp",
     github: "https://github.com",
     demo: "https://demo.com",
     stats: {
@@ -55,7 +55,7 @@ const projects = [
     gradient: "from-emerald-500/30 via-green-500/20 to-teal-500/30",
     accentColor: "oklch(0.75 0.18 145)",
     borderGradient: "from-emerald-500 via-green-500 to-teal-500",
-    image: "/projects/metricsdash.png",
+    image: "/projects/metricsdash.webp",
     github: "https://github.com",
     demo: "https://demo.com",
     stats: {
@@ -74,7 +74,7 @@ const projects = [
     gradient: "from-orange-500/30 via-amber-500/20 to-yellow-500/30",
     accentColor: "oklch(0.7 0.18 60)",
     borderGradient: "from-orange-500 via-amber-500 to-yellow-500",
-    image: "/projects/microservices-hub.png",
+    image: "/projects/microservices-hub.webp",
     github: "https://github.com",
     demo: "https://demo.com",
     stats: {
@@ -93,7 +93,7 @@ const projects = [
     gradient: "from-violet-500/30 via-purple-500/20 to-fuchsia-500/30",
     accentColor: "oklch(0.72 0.21 300)",
     borderGradient: "from-violet-500 via-purple-500 to-fuchsia-500",
-    image: "/projects/devops-command-center.png",
+    image: "/projects/devops-command-center.webp",
     github: "https://github.com",
     demo: "https://demo.com",
     stats: {
@@ -112,7 +112,7 @@ const projects = [
     gradient: "from-green-500/30 via-emerald-500/20 to-lime-500/30",
     accentColor: "oklch(0.76 0.18 150)",
     borderGradient: "from-green-500 via-emerald-500 to-lime-500",
-    image: "/projects/fintrack-pro.png",
+    image: "/projects/fintrack-pro.webp",
     github: "https://github.com",
     demo: "https://demo.com",
     stats: {
@@ -131,7 +131,7 @@ const projects = [
     gradient: "from-red-500/30 via-rose-500/20 to-pink-500/30",
     accentColor: "oklch(0.74 0.2 20)",
     borderGradient: "from-red-500 via-rose-500 to-pink-500",
-    image: "/projects/healthsync.png",
+    image: "/projects/healthsync.webp",
     github: "https://github.com",
     demo: "https://demo.com",
     stats: {
@@ -150,7 +150,7 @@ const projects = [
     gradient: "from-sky-500/30 via-cyan-500/20 to-blue-500/30",
     accentColor: "oklch(0.75 0.2 230)",
     borderGradient: "from-sky-500 via-cyan-500 to-blue-500",
-    image: "/projects/edusphere.png",
+    image: "/projects/edusphere.webp",
     github: "https://github.com",
     demo: "https://demo.com",
     stats: {
@@ -169,7 +169,7 @@ const projects = [
     gradient: "from-orange-500/30 via-amber-500/20 to-yellow-500/30",
     accentColor: "oklch(0.78 0.19 75)",
     borderGradient: "from-orange-500 via-amber-500 to-yellow-500",
-    image: "/projects/commerceflow.png",
+    image: "/projects/commerceflow.webp",
     github: "https://github.com",
     demo: "https://demo.com",
     stats: {
@@ -188,7 +188,7 @@ const projects = [
     gradient: "from-slate-500/30 via-gray-500/20 to-zinc-500/30",
     accentColor: "oklch(0.68 0.05 260)",
     borderGradient: "from-slate-500 via-gray-500 to-zinc-500",
-    image: "/projects/cyberguard-x.png",
+    image: "/projects/cyberguard-x.webp",
     github: "https://github.com",
     demo: "https://demo.com",
     stats: {
@@ -207,7 +207,7 @@ const projects = [
     gradient: "from-pink-500/30 via-purple-500/20 to-indigo-500/30",
     accentColor: "oklch(0.73 0.22 320)",
     borderGradient: "from-pink-500 via-purple-500 to-indigo-500",
-    image: "/projects/streamforge.png",
+    image: "/projects/streamforge.webp",
     github: "https://github.com",
     demo: "https://demo.com",
     stats: {
@@ -226,7 +226,7 @@ const projects = [
     gradient: "from-teal-500/30 via-emerald-500/20 to-cyan-500/30",
     accentColor: "oklch(0.74 0.17 180)",
     borderGradient: "from-teal-500 via-emerald-500 to-cyan-500",
-    image: "/projects/smartlogix.png",
+    image: "/projects/smartlogix.webp",
     github: "https://github.com",
     demo: "https://demo.com",
     stats: {

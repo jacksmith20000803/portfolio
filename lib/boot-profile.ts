@@ -7,5 +7,5 @@ export const bootProfile = {
   status: "Available for opportunities",
   email: "cartoonverseytvid@gmail.com",
   location: "Remote · Worldwide",
-  photoSrc: "/profile.png",
+  photoSrc: "/profile.webp",
 } as const

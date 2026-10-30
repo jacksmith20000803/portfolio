@@ -11,7 +11,7 @@ const highlights = [
     description: "Building production-grade applications",
     gradient: "from-cyan-500/30 to-blue-500/30",
     accentColor: "oklch(0.70 0.2 200)",
-    bgImage: "./about/bg-1.png",
+    bgImage: "./about/bg-1.webp",
   },
   {
     icon: Rocket,
@@ -19,7 +19,7 @@ const highlights = [
     description: "From startups to enterprise",
     gradient: "from-violet-500/30 to-purple-500/30",
     accentColor: "oklch(0.72 0.22 310)",
-    bgImage: "./about/bg-2.png",
+    bgImage: "./about/bg-2.webp",
   },
   {
     icon: Users,
@@ -27,7 +27,7 @@ const highlights = [
     description: "Led teams of 5-15 engineers",
     gradient: "from-emerald-500/30 to-teal-500/30",
     accentColor: "oklch(0.75 0.18 145)",
-    bgImage: "./about/bg-3.png",
+    bgImage: "./about/bg-3.webp",
   },
   {
     icon: Lightbulb,
@@ -35,7 +35,7 @@ const highlights = [
     description: "Engineering with business impact",
     gradient: "from-amber-500/30 to-orange-500/30",
     accentColor: "oklch(0.7 0.18 60)",
-    bgImage: "./about/bg-4.png",
+    bgImage: "./about/bg-4.webp",
   },
 ]
 
